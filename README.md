@@ -1,10 +1,12 @@
 # sio_local
 
-sio_local is a protocol for the Gameboy Advance that uses the GBA's serial in/out (SIO) communication functionality to support four local players with rumble. It is based on the Gameboy Player's SIO Rumble functionality. 
+sio_local is a protocol for the Gameboy Advance that uses the GBA's serial in/out (SIO) communication functionality to support four local players with rumble on the Gameboy Player. It is based on the Gameboy Player's SIO Rumble functionality. 
 
 This repository contains patch and binary releases for the project.
 
 A fork of VBA-M which supports sio_local, as well as GBP SIO Rumble, can be found at https://github.com/illinx/visualboyadvance-m/tree/sio_local
+
+A library you can include in GBA projects to support sio_local can be found at https://github.com/illinx/gba-sio_local
 
 __The Spec__
 
@@ -97,5 +99,5 @@ Bomberman Tournament
 * "Player" is now a selectable option for each char in "1 Player" battle mode, and will use the corresponding controller.
 
 Invader
-* In 1P Arcade, Suvival, and Boss Attack modes, P2 can press Start to join the game.
+* In 1P Arcade, Survival, and Boss Attack modes, P2 can press Start to join the game.
 * The Kill % stat will credit all kills to P1, since it checks which console got the kill, not which player.
