@@ -81,6 +81,7 @@ __Individual Game Notes__
 Sword Of Mana
 
 * Press P2 select to join and quit the game, when there is a companion in the party. The AI will take over when P2 is not tagged in. HUD will show in full mode when P2 is active.
+* For some reason, P2 control of the girl will not work properly on the first screen she joins your party--change screens once and P2 will work normally.
 
 Double Dragon Advance
 
